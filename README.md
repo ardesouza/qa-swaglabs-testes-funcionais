@@ -43,6 +43,22 @@ Foram elaborados quatro casos de teste, utilizando duas abordagens de documenta�
 - **Técnicas utilizadas:** Step-by-Step e BDD (Gherkin)
 - **Gerenciamento das execuções:** Zephyr Scale
 
+## Documentação complementar — Confluence
+
+A documentação do projeto também foi organizada no Confluence, reunindo informações e artefatos em um espaço dedicado ao QA SwagLabs Shopping.
+
+O espaço contempla:
+
+- Visão geral do projeto.
+- Requisitos e histórias de usuário.
+- Planejamento de testes funcionais.
+- Casos de teste — Step-by-Step e BDD.
+- Execução, resultados e evidências.
+- Gerenciamento de defeitos e ciclo de vida de bugs.
+- Documentação complementar e repositório.
+
+**Espaço Confluence:** [QA SwagLabs Shopping](https://ardesouza.atlassian.net/wiki/x/sQAT)
+
 ## Resultados dos testes
 
 Os quatro casos de teste foram executados manualmente na plataforma SwagLabs.
