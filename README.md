@@ -2,38 +2,65 @@
 
 ## Sobre o projeto
 
-Projeto de QA voltado ao planejamento, documentação e execução de testes funcionais manuais na plataforma [SwagLabs](https://www.saucedemo.com/).
+Projeto de **Quality Assurance (QA)** com foco no planejamento, documentação e execução de testes funcionais manuais na plataforma [SwagLabs](https://www.saucedemo.com/).
 
-O objetivo é validar funcionalidades essenciais da aplicação, identificando possíveis falhas e verificando se os comportamentos estão de acordo com os critérios de aceitação definidos.
+O objetivo é validar funcionalidades essenciais da aplicação, verificar se os comportamentos estão de acordo com os requisitos definidos e registrar os resultados das execuções.
 
-## Objetivos dos testes
+## Objetivos
 
 - Validar o acesso ao sistema com credenciais válidas.
 - Verificar o tratamento de credenciais inválidas.
 - Validar a inclusão de produtos no carrinho.
-- Conferir a atualização do indicador e o conteúdo do carrinho.
+- Conferir a atualização do indicador de quantidade de itens.
+- Verificar se os produtos adicionados são exibidos corretamente no carrinho.
 
-## Ferramentas utilizadas
+## Ferramentas e tecnologias
 
-- **Jira:** gerenciamento do projeto e histórias de usuário.
-- **Zephyr Scale:** criação e gerenciamento dos casos de teste, ciclos e execuções.
-- **Git e GitHub:** versionamento e documentação do projeto.
-- **Google Chrome:** navegador utilizado nos testes.
+| Ferramenta | Aplicação no projeto |
+|---|---|
+| Jira | Gerenciamento do projeto e histórias de usuário |
+| Zephyr Scale | Criação e gerenciamento dos casos de teste, ciclos e execuções |
+| Git | Versionamento dos arquivos |
+| GitHub | Hospedagem do repositório e documentação |
+| Google Chrome | Navegador utilizado nos testes |
 
 ## Escopo dos testes
 
-| Código | Caso de teste | Tipo |
+Foram elaborados quatro casos de teste, utilizando duas abordagens de documentação:
+
+| ID | Cenário de teste | Técnica |
 |---|---|---|
 | QAS-T1 | Login com credenciais válidas | Step-by-Step |
 | QAS-T2 | Login com credenciais inválidas | Step-by-Step |
 | QAS-T3 | Login com credenciais válidas | BDD |
 | QAS-T4 | Adicionar produto ao carrinho | BDD |
 
-## Ciclo de testes
+## Planejamento e execução
 
-- **Ciclo:** QAS-R1 — Ciclo de Testes Funcionais — SwagLabs
-- **Abordagem:** testes funcionais manuais.
-- **Técnicas:** Step-by-Step e BDD (Gherkin).
+- **Projeto Jira:** QA SwagLabs Shopping (QAS)
+- **Ciclo de testes:** QAS-R1 — Ciclo de Testes Funcionais — SwagLabs
+- **Tipo de teste:** Funcional manual
+- **Técnicas utilizadas:** Step-by-Step e BDD (Gherkin)
+- **Gerenciamento das execuções:** Zephyr Scale
+
+## Resultados dos testes
+
+Os quatro casos de teste foram executados manualmente na plataforma SwagLabs.
+
+| ID | Cenário | Resultado |
+|---|---|---|
+| QAS-T1 | Login com credenciais válidas | Aprovado |
+| QAS-T2 | Login com credenciais inválidas | Aprovado |
+| QAS-T3 | Login com credenciais válidas (BDD) | Aprovado |
+| QAS-T4 | Adicionar produto ao carrinho | Aprovado |
+
+**Resumo da execução:**
+
+- Total de casos executados: 4
+- Aprovados: 4
+- Reprovados: 0
+
+Os resultados foram registrados no Zephyr Scale.
 
 ## Documentação do projeto
 
@@ -47,8 +74,8 @@ O objetivo é validar funcionalidades essenciais da aplicação, identificando p
 
 ### Casos de teste
 
-- [Casos Step-by-Step](docs/casos-de-teste/casos-step-by-step.pdf)
-- [Casos BDD (Gherkin)](docs/casos-de-teste/casos-bdd.pdf)
+- [Casos de Teste — Step-by-Step](docs/casos-de-teste/casos-step-by-step.pdf)
+- [Casos de Teste — BDD (Gherkin)](docs/casos-de-teste/casos-bdd.pdf)
 
 ### Evidências de execução
 
@@ -69,20 +96,30 @@ qa-swaglabs-testes-funcionais/
 │   ├── historia-2-adicionar-produto-ao-carrinho.pdf
 │   ├── mind-map-login.pdf
 │   └── plano_de_testes_swagLabs.pdf
-└── evidencias/
-    ├── carrinho/
-    ├── login-falha/
-    └── login-sucesso/
+├── evidencias/
+│   ├── carrinho/
+│   │   └── carrinho.pdf
+│   ├── login-falha/
+│   │   └── login-falha-swaglabs.pdf
+│   └── login-sucesso/
+│       └── login-sucesso-swaglabs.pdf
+└── README.md
 ```
 
-## Evidências
+## Tecnologias e práticas aplicadas
 
-O diretório `evidencias` contém registros das execuções dos cenários de login e inclusão de produtos no carrinho.
+Durante o desenvolvimento deste projeto, foram aplicados conceitos e práticas de QA, incluindo:
 
-## Resultados
-
-Os quatro casos de teste foram executados manualmente na plataforma SwagLabs, com os resultados registrados no Zephyr Scale.
+- Organização e planejamento de testes funcionais.
+- Escrita de histórias de usuário e critérios de aceitação.
+- Elaboração de casos de teste com Step-by-Step e BDD.
+- Gerenciamento de testes com Jira e Zephyr Scale.
+- Execução manual e registro de resultados.
+- Documentação de evidências.
+- Versionamento e publicação de projetos com Git e GitHub.
 
 ## Considerações finais
 
-Este projeto demonstra a aplicação prática de conceitos de Quality Assurance (QA), incluindo planejamento de testes, escrita de histórias de usuário, elaboração de casos de teste, execução manual, registro de resultados e organização de evidências.
+O projeto demonstra um fluxo prático de trabalho em Quality Assurance, desde o planejamento e a elaboração dos casos de teste até a execução, documentação e registro dos resultados.
+
+O repositório reúne os artefatos produzidos, permitindo acompanhar a organização e a aplicação das atividades de testes funcionais manuais.
