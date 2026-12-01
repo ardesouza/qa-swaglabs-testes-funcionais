@@ -35,6 +35,27 @@ O objetivo é validar funcionalidades essenciais da aplicação, identificando p
 - **Abordagem:** testes funcionais manuais.
 - **Técnicas:** Step-by-Step e BDD (Gherkin).
 
+## Documentação do projeto
+
+### Planejamento e requisitos
+
+- [Plano de Testes](docs/plano_de_testes_swagLabs.pdf)
+- [História de Usuário — Login](docs/historia-1-login-no-sistema.pdf)
+- [História de Usuário — Adicionar produto ao carrinho](docs/historia-2-adicionar-produto-ao-carrinho.pdf)
+- [Mapa Mental — Login](docs/mind-map-login.pdf)
+- [Fluxo de Trabalho e Ciclo de Vida de Bugs](docs/fluxo-de-trabalho-e-bugs.pdf)
+
+### Casos de teste
+
+- [Casos Step-by-Step](docs/casos-de-teste/casos-step-by-step.pdf)
+- [Casos BDD (Gherkin)](docs/casos-de-teste/casos-bdd.pdf)
+
+### Evidências de execução
+
+- [Login com sucesso](evidencias/login-sucesso/login-sucesso-swaglabs.pdf)
+- [Login com credenciais inválidas](evidencias/login-falha/login-falha-swaglabs.pdf)
+- [Adição de produto ao carrinho](evidencias/carrinho/carrinho.pdf)
+
 ## Estrutura do repositório
 
 ```text
