@@ -20,6 +20,7 @@ O objetivo é validar funcionalidades essenciais da aplicação, verificar se os
 |---|---|
 | Jira | Gerenciamento do projeto e histórias de usuário |
 | Zephyr Scale | Criação e gerenciamento dos casos de teste, ciclos e execuções |
+| Confluence | Documentação e centralização das informações do projeto |
 | Git | Versionamento dos arquivos |
 | GitHub | Hospedagem do repositório e documentação |
 | Google Chrome | Navegador utilizado nos testes |
