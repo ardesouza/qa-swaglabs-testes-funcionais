@@ -1,10 +1,30 @@
 # QA SwagLabs Shopping — Testes Funcionais Manuais
 
+<p align="center">
+  <img src="assets/capa.webp" alt="QA SwagLabs Shopping" width="850">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/QA-Testes%20Manuais-blue">
+  <img src="https://img.shields.io/badge/Jira-Gerenciamento-0052CC">
+  <img src="https://img.shields.io/badge/Zephyr%20Scale-Testes-6554C0">
+  <img src="https://img.shields.io/badge/Confluence-Documentação-1868DB">
+  <img src="https://img.shields.io/badge/Status-Concluído-success">
+</p>
+
+<p align="center">
+  <strong>Planejamento, documentação e execução de testes funcionais manuais na plataforma SwagLabs.</strong>
+</p>
+
+---
+
 ## Sobre o projeto
 
-Projeto de **Quality Assurance (QA)** com foco no planejamento, documentação e execução de testes funcionais manuais na plataforma [SwagLabs](https://www.saucedemo.com/).
+Este projeto de **Quality Assurance (QA)** foi desenvolvido com foco na validação de funcionalidades essenciais da plataforma [SwagLabs](https://www.saucedemo.com/), utilizando testes funcionais manuais.
 
-O objetivo é validar funcionalidades essenciais da aplicação, verificar se os comportamentos estão de acordo com os requisitos definidos e registrar os resultados das execuções.
+O trabalho contempla desde a identificação dos requisitos e elaboração das histórias de usuário até o planejamento, criação, execução e documentação dos casos de teste.
+
+A gestão das atividades foi realizada no Jira, os testes foram organizados e executados com Zephyr Scale, e a documentação complementar foi centralizada no Confluence.
 
 ## Objetivos
 
@@ -16,70 +36,126 @@ O objetivo é validar funcionalidades essenciais da aplicação, verificar se os
 
 ## Ferramentas e tecnologias
 
-| Ferramenta | Aplicação no projeto |
-|---|---|
-| Jira | Gerenciamento do projeto e histórias de usuário |
-| Zephyr Scale | Criação e gerenciamento dos casos de teste, ciclos e execuções |
-| Confluence | Documentação e centralização das informações do projeto |
-| Git | Versionamento dos arquivos |
-| GitHub | Hospedagem do repositório e documentação |
-| Google Chrome | Navegador utilizado nos testes |
+| Ferramenta    | Aplicação no projeto                                        |
+| ------------- | ----------------------------------------------------------- |
+| Jira          | Gerenciamento do projeto, requisitos e histórias de usuário |
+| Zephyr Scale  | Criação, organização e execução dos casos de teste          |
+| Confluence    | Documentação e centralização das informações do projeto     |
+| Git           | Versionamento dos arquivos                                  |
+| GitHub        | Hospedagem do repositório e compartilhamento dos artefatos  |
+| Google Chrome | Navegador utilizado na execução dos testes                  |
 
 ## Escopo dos testes
 
-Foram elaborados quatro casos de teste, utilizando duas abordagens de documentação:
+Foram definidos cenários para validar os seguintes comportamentos da aplicação:
 
-| ID | Cenário de teste | Técnica |
-|---|---|---|
-| QAS-T1 | Login com credenciais válidas | Step-by-Step |
+- Autenticação com credenciais válidas.
+- Tratamento de tentativas de login com credenciais inválidas.
+- Adição de produtos ao carrinho de compras.
+- Atualização do indicador de quantidade de itens.
+- Exibição dos produtos adicionados no carrinho.
+
+### Casos de teste
+
+Foram elaborados quatro casos de teste utilizando as técnicas Step-by-Step e BDD (Behavior-Driven Development).
+
+| ID     | Cenário de teste                | Técnica      |
+| ------ | ------------------------------- | ------------ |
+| QAS-T1 | Login com credenciais válidas   | Step-by-Step |
 | QAS-T2 | Login com credenciais inválidas | Step-by-Step |
-| QAS-T3 | Login com credenciais válidas | BDD |
-| QAS-T4 | Adicionar produto ao carrinho | BDD |
+| QAS-T3 | Login com credenciais válidas   | BDD          |
+| QAS-T4 | Adicionar produto ao carrinho   | BDD          |
 
 ## Planejamento e execução
 
-- **Projeto Jira:** QA SwagLabs Shopping (QAS)
-- **Ciclo de testes:** QAS-R1 — Ciclo de Testes Funcionais — SwagLabs
-- **Tipo de teste:** Funcional manual
-- **Técnicas utilizadas:** Step-by-Step e BDD (Gherkin)
-- **Gerenciamento das execuções:** Zephyr Scale
+O gerenciamento do projeto e dos testes foi organizado da seguinte forma:
 
-## Documentação complementar — Confluence
+- **Projeto Jira:** QA SwagLabs Shopping (QAS).
+- **Ciclo de testes:** QAS-R1 — Ciclo de Testes Funcionais — SwagLabs.
+- **Tipo de teste:** Funcional manual.
+- **Técnicas utilizadas:** Step-by-Step e BDD (Gherkin).
+- **Gerenciamento das execuções:** Zephyr Scale.
 
-A documentação do projeto também foi organizada no Confluence, reunindo informações e artefatos em um espaço dedicado ao QA SwagLabs Shopping.
+### Gerenciamento do projeto — Jira
 
-O espaço contempla:
+O Jira foi utilizado para organizar as histórias de usuário, requisitos e atividades relacionadas ao projeto.
 
-- Visão geral do projeto.
-- Requisitos e histórias de usuário.
-- Planejamento de testes funcionais.
-- Casos de teste — Step-by-Step e BDD.
-- Execução, resultados e evidências.
-- Gerenciamento de defeitos e ciclo de vida de bugs.
-- Documentação complementar e repositório.
+<!-- IMAGEM 1: inserir captura do Jira mostrando o projeto e as histórias de usuário -->
 
-**Espaço Confluence:** [QA SwagLabs Shopping](https://ardesouza.atlassian.net/wiki/x/sQAT)
+<p align="center">   <img src="/assets/jira-projeto.png" alt="Gerenciamento do projeto no Jira" width="850"> </p>
+
+### Gerenciamento e execução — Zephyr Scale
+
+O Zephyr Scale foi utilizado para estruturar os casos de teste, organizar o ciclo de execução e registrar os resultados obtidos.
+
+<!-- IMAGEM 2: inserir captura do Zephyr Scale mostrando os casos de teste e resultados -->
+
+<p align="center">   <img src="assets/zephyr-testes.png" alt="Casos de teste e execução no Zephyr Scale" width="850"> </p>
 
 ## Resultados dos testes
 
 Os quatro casos de teste foram executados manualmente na plataforma SwagLabs.
 
-| ID | Cenário | Resultado |
-|---|---|---|
-| QAS-T1 | Login com credenciais válidas | Aprovado |
-| QAS-T2 | Login com credenciais inválidas | Aprovado |
-| QAS-T3 | Login com credenciais válidas (BDD) | Aprovado |
-| QAS-T4 | Adicionar produto ao carrinho | Aprovado |
+| ID     | Cenário                             | Resultado |
+| ------ | ----------------------------------- | --------- |
+| QAS-T1 | Login com credenciais válidas       | Aprovado  |
+| QAS-T2 | Login com credenciais inválidas     | Aprovado  |
+| QAS-T3 | Login com credenciais válidas (BDD) | Aprovado  |
+| QAS-T4 | Adicionar produto ao carrinho       | Aprovado  |
 
 **Resumo da execução:**
 
-- Total de casos executados: 4
-- Aprovados: 4
-- Reprovados: 0
+- Total de casos executados: 4.
+- Aprovados: 4.
+- Reprovados: 0.
 
 Os resultados foram registrados no Zephyr Scale.
 
-## Documentação do projeto
+## Evidências dos testes
+
+As capturas abaixo demonstram os principais cenários validados durante a execução.
+
+### Login com credenciais válidas
+
+<!-- IMAGEM 3: inserir captura da aplicação após login realizado com sucesso -->
+
+<p align="center">   <img src="assets/login-swaglabs.png" alt="Login realizado com sucesso na SwagLabs" width="750"> </p>
+
+### Login com credenciais inválidas
+
+<!-- IMAGEM 4: inserir captura da mensagem de erro após tentativa de login inválida -->
+
+<p align="center">   <img src="assets/login-falha.png" alt="Mensagem de erro no login da SwagLabs" width="750"> </p>
+
+### Adição de produto ao carrinho
+
+<!-- IMAGEM 5: inserir captura do carrinho com o produto adicionado -->
+
+<p align="center">   <img src="assets/carrinho-swaglabs.png" alt="Produto adicionado ao carrinho da SwagLabs" width="750"> </p>
+
+## Documentação do projeto — Confluence
+
+A documentação complementar foi organizada no Confluence, em um espaço dedicado ao projeto QA SwagLabs Shopping.
+
+O espaço reúne:
+
+- Visão geral do projeto.
+- Requisitos e histórias de usuário.
+- Planejamento de testes funcionais.
+- Casos de teste Step-by-Step e BDD.
+- Execução, resultados e evidências.
+- Gerenciamento de defeitos e ciclo de vida de bugs.
+- Documentação complementar e repositório.
+
+<!-- IMAGEM 6: inserir captura da árvore de páginas do espaço Confluence -->
+
+<p align="center">   <img src="assets/confluence-documentacao.png" alt="Organização da documentação no Confluence" width="150"> </p>
+
+**Acesso à documentação:** [QA SwagLabs Shopping — Confluence](COLE_AQUI_O_LINK_DO_ESPACO)
+
+## Documentação e artefatos
+
+Os documentos produzidos durante o projeto estão disponíveis no repositório.
 
 ### Planejamento e requisitos
 
@@ -94,7 +170,7 @@ Os resultados foram registrados no Zephyr Scale.
 - [Casos de Teste — Step-by-Step](docs/casos-de-teste/casos-step-by-step.pdf)
 - [Casos de Teste — BDD (Gherkin)](docs/casos-de-teste/casos-bdd.pdf)
 
-### Evidências de execução
+### Evidências em PDF
 
 - [Login com sucesso](evidencias/login-sucesso/login-sucesso-swaglabs.pdf)
 - [Login com credenciais inválidas](evidencias/login-falha/login-falha-swaglabs.pdf)
@@ -104,6 +180,14 @@ Os resultados foram registrados no Zephyr Scale.
 
 ```text
 qa-swaglabs-testes-funcionais/
+├── assets/
+│   ├── capa.png
+│   ├── jira-projeto.png
+│   ├── zephyr-testes.png
+│   ├── login-swaglabs.png
+│   ├── login-falha.png
+│   ├── carrinho-swaglabs.png
+│   └── confluence-documentacao.png
 ├── docs/
 │   ├── casos-de-teste/
 │   │   ├── casos-bdd.pdf
@@ -123,20 +207,24 @@ qa-swaglabs-testes-funcionais/
 └── README.md
 ```
 
-## Tecnologias e práticas aplicadas
-
-Durante o desenvolvimento deste projeto, foram aplicados conceitos e práticas de QA, incluindo:
+## Práticas de Quality Assurance aplicadas
 
 - Organização e planejamento de testes funcionais.
-- Escrita de histórias de usuário e critérios de aceitação.
+- Análise de requisitos e elaboração de histórias de usuário.
+- Definição de critérios de aceitação.
 - Elaboração de casos de teste com Step-by-Step e BDD.
 - Gerenciamento de testes com Jira e Zephyr Scale.
 - Execução manual e registro de resultados.
 - Documentação de evidências.
-- Versionamento e publicação de projetos com Git e GitHub.
+- Centralização da documentação no Confluence.
+- Versionamento e publicação de artefatos com Git e GitHub.
 
 ## Considerações finais
 
-O projeto demonstra um fluxo prático de trabalho em Quality Assurance, desde o planejamento e a elaboração dos casos de teste até a execução, documentação e registro dos resultados.
+O projeto demonstra a aplicação prática de um fluxo de trabalho em Quality Assurance, abrangendo planejamento, documentação, elaboração de casos de teste, execução manual e registro dos resultados.
 
-O repositório reúne os artefatos produzidos, permitindo acompanhar a organização e a aplicação das atividades de testes funcionais manuais.
+A integração entre Jira, Zephyr Scale, Confluence e GitHub permitiu organizar as atividades e manter os artefatos do projeto documentados e acessíveis.
+
+---
+
+<p align="center">   <strong>QA SwagLabs Shopping</strong><br>   Projeto de testes funcionais manuais. </p>
