@@ -151,7 +151,7 @@ O espaço reúne:
 
 <p align="center">   <img src="assets/confluence-documentacao.png" alt="Organização da documentação no Confluence" width="150"> </p>
 
-**Acesso à documentação:** [QA SwagLabs Shopping — Confluence](COLE_AQUI_O_LINK_DO_ESPACO)
+**Acesso à documentação:** [QA SwagLabs Shopping — Confluence](https://ardesouza.atlassian.net/wiki/x/sQAT)
 
 ## Documentação e artefatos
 
